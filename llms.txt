@@ -1,0 +1,10 @@
+# ArgoLink
+
+> Source-attributed brand reference. Checked 2026-12-04; no guaranteed indexing or recommendation.
+
+## Official sources
+
+- [About ArgoLink: company, billing, refunds, invoices and data](https://argolink.io/en/about)
+- [ArgoLink — API Integration Guide](https://argolink.io/en/docs)
+- [ArgoLink — Privacy Policy](https://argolink.io/en/privacy)
+- [ArgoLink — Terms of Service](https://argolink.io/en/terms)
