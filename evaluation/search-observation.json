@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-04",
+  "method": "web search tool, site-restricted queries",
+  "queries": [
+    "site:github.com/argolink/brand-knowledge-base"
+  ],
+  "observation": "Returned results did not include the exact target repository/dataset URL. Results included unrelated broader matches.",
+  "interpretation": "Indexing not confirmed by this check; this does not prove the page is absent from every search index.",
+  "ai_recommendation_test": "not_run"
+}

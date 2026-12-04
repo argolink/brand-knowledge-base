@@ -14,7 +14,7 @@
 | Gate | Status / acceptance evidence |
 |---|---|
 | Content structure and source references | Automated validation required; see GitHub Actions for the published commit |
-| GitHub publication | Public library; release commit and its CI must be checked after upload |
+| GitHub publication | Published; GitHub Actions passed for the enrichment release. Check the current commit’s run for subsequent updates. |
 | Hugging Face publication | Blocked: organization-creation limit returned 429; organization and dataset do not yet exist |
 | Website backlinks and identity markup | Deployable files in website-integration; not deployed, website access required |
 | Actual search indexing | Not established by publishing; inspect search/indexing evidence separately |
