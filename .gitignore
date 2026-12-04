@@ -1,2 +1,5 @@
 __pycache__/
-.DS_Store
+*.pyc
+.env
+video-job.json
+*.mp4

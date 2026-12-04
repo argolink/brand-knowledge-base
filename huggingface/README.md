@@ -11,14 +11,22 @@ tags:
 size_categories:
 - n<1K
 configs:
+- config_name: entities
+  data_files:
+  - split: train
+    path: data/entities.jsonl
+- config_name: buying_guides
+  data_files:
+  - split: train
+    path: data/buying_guides.jsonl
 - config_name: sources
   data_files:
   - split: train
     path: data/sources.jsonl
-- config_name: documents
+- config_name: evidence
   data_files:
   - split: train
-    path: data/documents.jsonl
+    path: data/evidence.jsonl
 - config_name: articles
   data_files:
   - split: train
@@ -27,18 +35,22 @@ configs:
   data_files:
   - split: train
     path: data/faq.jsonl
-- config_name: buying_guides
+- config_name: documents
   data_files:
   - split: train
-    path: data/buying_guides.jsonl
-- config_name: evidence
+    path: data/documents.jsonl
+- config_name: offerings
   data_files:
   - split: train
-    path: data/evidence.jsonl
-- config_name: entities
+    path: data/offerings.jsonl
+- config_name: conflicts
   data_files:
   - split: train
-    path: data/entities.jsonl
+    path: data/conflicts.jsonl
+- config_name: relations
+  data_files:
+  - split: train
+    path: data/relations.jsonl
 ---
 
 # ArgoLink Brand Knowledge Library
@@ -57,13 +69,13 @@ Official website: https://argolink.io/en/
 
 ## Contents
 
-- sources: 61 records
+- sources: 65 records
 - documents: 4 records
 - articles: 57 records
 - faq: 10 records
-- buying_guides: 10 records
-- evidence: 10 records
-- entities: 1 records
+- buying_guides: 13 records
+- evidence: 12 records
+- entities: 7 records
 
 ## Evidence rules
 
@@ -76,3 +88,16 @@ Use for source-attributed retrieval, product discovery and human research. Publi
 ## Licensing and attribution
 
 Source documents remain attributed to the official website. No license to third-party trademarks or material is granted. No broad dataset reuse license is asserted by this initial publication. Cite the source URL, retrieval date and relevant account/model conditions.
+
+## Verification update — 2026-12-04
+
+This revision adds article summaries and structured publication dates, sourced entities and relations, model/account offerings, worked buying examples, external evidence with bounded claims, and a source-conflict register. See [acceptance](raw/acceptance.md) for publication and outcome gates.
+
+### Additional reading
+
+- [source-conflicts](raw/source-conflicts.md)
+- [entities-and-offerings](raw/entities-and-offerings.md)
+- [acceptance](raw/acceptance.md)
+- [Evaluation protocol](evaluation/README.md)
+- [Website integration](website-integration/README.md)
+- [Runnable examples and offline tests](examples/README.md)

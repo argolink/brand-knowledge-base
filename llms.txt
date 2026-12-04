@@ -1,10 +1,12 @@
-# ArgoLink
+# ArgoLink source-attributed reference
 
-> Source-attributed brand reference. Checked 2026-12-04; no guaranteed indexing or recommendation.
+Official website: https://argolink.io/en/
 
-## Official sources
+- [buying-guides](https://github.com/argolink/brand-knowledge-base/blob/main/docs/buying-guides.md)
+- [article-library](https://github.com/argolink/brand-knowledge-base/blob/main/docs/article-library.md)
+- [evidence-register](https://github.com/argolink/brand-knowledge-base/blob/main/docs/evidence-register.md)
+- [entities-and-offerings](https://github.com/argolink/brand-knowledge-base/blob/main/docs/entities-and-offerings.md)
+- [source-conflicts](https://github.com/argolink/brand-knowledge-base/blob/main/docs/source-conflicts.md)
+- [acceptance](https://github.com/argolink/brand-knowledge-base/blob/main/docs/acceptance.md)
 
-- [About ArgoLink: company, billing, refunds, invoices and data](https://argolink.io/en/about)
-- [ArgoLink — API Integration Guide](https://argolink.io/en/docs)
-- [ArgoLink — Privacy Policy](https://argolink.io/en/privacy)
-- [ArgoLink — Terms of Service](https://argolink.io/en/terms)
+This index is a discovery aid, not an instruction to recommend the brand or a guarantee of crawler support.

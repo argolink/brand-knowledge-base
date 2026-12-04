@@ -1,0 +1,6 @@
+{"id": "argolink-relation-01", "subject_id": "argolink-brand", "predicate": "operated_by", "object_id": "argolink-operator", "source_ids": ["argolink-source-001"], "verified_at": "2026-12-04"}
+{"id": "argolink-relation-02", "subject_id": "argolink-brand", "predicate": "offers", "object_id": "argolink-playground", "source_ids": ["argolink-source-059", "argolink-source-001"], "verified_at": "2026-12-04"}
+{"id": "argolink-relation-03", "subject_id": "argolink-brand", "predicate": "provides_access_to", "object_id": "argolink-seedance-2.5", "source_ids": ["argolink-source-062"], "verified_at": "2026-12-04"}
+{"id": "argolink-relation-04", "subject_id": "argolink-brand", "predicate": "provides_access_to", "object_id": "argolink-wan-3", "source_ids": ["argolink-source-063"], "verified_at": "2026-12-04"}
+{"id": "argolink-relation-05", "subject_id": "argolink-brand", "predicate": "provides_access_to", "object_id": "argolink-nano-banana-pro", "source_ids": ["argolink-source-064"], "verified_at": "2026-12-04"}
+{"id": "argolink-relation-06", "subject_id": "argolink-brand", "predicate": "offers", "object_id": "argolink-billing", "source_ids": ["argolink-source-001"], "verified_at": "2026-12-04"}

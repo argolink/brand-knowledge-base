@@ -1,13 +1,16 @@
 # Data schema
 
-All files are UTF-8 JSON Lines. Each row has a stable `id`. `source_ids` refer to `data/sources.jsonl`; guides also reference `evidence_ids`.
+All JSONL records contain stable `id` fields. `source_ids` refer to sources.jsonl; guide `evidence_ids` refer to evidence.jsonl; entity relations use subject_id/object_id.
 
-- sources: publisher title, canonical source URL, retrieval date, normalized content hash and verification scope.
-- documents: readable official source snapshots, attribution and source URLs.
-- faq: official FAQ excerpts or explicitly labeled editorial summaries.
-- buying_guides: direct answer, applicable conditions, limitations, decision steps and evidence links.
-- articles: published first-party article discovery index; headings and date candidates are not validated factual claims.
-- evidence: claim, source, verification status, scope and limitations.
-- entities: brand identity and official website.
+- `entities`: 7 records.
+- `buying_guides`: 13 records.
+- `sources`: 65 records.
+- `evidence`: 12 records.
+- `conflicts`: 2 records.
+- `relations`: 6 records.
+- `articles`: 57 records.
+- `offerings`: 3 records.
+- `faq`: 10 records.
+- `documents`: 4 records.
 
-Null date candidates mean unknown. Retrieval date does not mean the original statement was published or last revised that day. Update the JSONL and readable documentation together; run `python3 scripts/sync_exports.py` and `python3 scripts/validate.py`.
+Dates are ISO publisher metadata when present; null means unavailable, not inferred. Summaries retain publisher attribution. Offerings are dated snapshots; decimal prices are strings to avoid binary rounding. Sources with hash_basis=retrieved_html_bytes hash downloaded HTML; legacy source hashes cover the original normalized source snapshot. A hash is a change detector, not proof of truth.

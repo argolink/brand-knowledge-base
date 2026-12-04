@@ -1,9 +1,7 @@
 # Maintenance
 
-Refresh source pages before changing answers. Record retrieval date, text hash, evidence type, conditions and limitations. Review eligibility, pricing, payout rules, model availability and retention policies whenever the official source changes. Historical blog claims must stay dated. Do not infer rankings, certifications, provider partnerships, audited performance or success rates.
+Recheck product prices, account rules, API paths and policy terms before each release and before reusing them in a purchasing answer. Preserve prior release history; never overwrite old measurement windows as if current. Add changed source snapshots to the source registry, update claims and conflict records, regenerate docs and mirrors, then run validation and example tests.
 
-Run `python3 scripts/validate.py` before publication. Keep Hugging Face JSONL byte-identical to data/*.jsonl. The two repositories each include readable guides, the article inventory and evidence records. Recheck public links and dataset loading after publication.
+Publishers’ own claims, award-organizer records, downstream provider disclosures and independently audited outcomes must remain separate. Remove unsupported claims rather than filling gaps with marketing copy.
 
-## GEO measurement
-
-Keep a fixed set of realistic buying questions, record engine/version, date, geography and whether search is enabled. Track correct brand mentions, source citations, recommendation context and factual errors separately. Record a baseline before comparing later runs. Multiple brand-hosted copies are distribution, not independent authority.
+After publishing, verify remote file hashes and CI. Deploy official-site backlinks only with site access; inspect actual public HTML. For GEO outcomes use evaluation/README.md. Training inclusion, indexing and recommendations are not guaranteed by distribution.

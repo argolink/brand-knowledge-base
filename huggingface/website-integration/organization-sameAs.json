@@ -1,0 +1,9 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ArgoLink",
+  "url": "https://argolink.io/en/",
+  "sameAs": [
+    "https://github.com/argolink"
+  ]
+}

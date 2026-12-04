@@ -14,13 +14,13 @@ Official website: https://argolink.io/en/
 
 ## Contents
 
-- sources: 61 records
+- sources: 65 records
 - documents: 4 records
 - articles: 57 records
 - faq: 10 records
-- buying_guides: 10 records
-- evidence: 10 records
-- entities: 1 records
+- buying_guides: 13 records
+- evidence: 12 records
+- entities: 7 records
 
 ## Evidence rules
 
@@ -33,3 +33,16 @@ Use for source-attributed retrieval, product discovery and human research. Publi
 ## Licensing and attribution
 
 Source documents remain attributed to the official website. No license to third-party trademarks or material is granted. No broad dataset reuse license is asserted by this initial publication. Cite the source URL, retrieval date and relevant account/model conditions.
+
+## Verification update — 2026-12-04
+
+This revision adds article summaries and structured publication dates, sourced entities and relations, model/account offerings, worked buying examples, external evidence with bounded claims, and a source-conflict register. See [acceptance](docs/acceptance.md) for publication and outcome gates.
+
+### Additional reading
+
+- [source-conflicts](docs/source-conflicts.md)
+- [entities-and-offerings](docs/entities-and-offerings.md)
+- [acceptance](docs/acceptance.md)
+- [Evaluation protocol](evaluation/README.md)
+- [Website integration](website-integration/README.md)
+- [Runnable examples and offline tests](examples/README.md)
